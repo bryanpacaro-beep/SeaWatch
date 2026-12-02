@@ -1,0 +1,16 @@
+{
+  "terminal.integrated.profiles.windows": {
+    "GitHub PowerShell": {
+      "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "args": [
+        "-NoLogo",
+        "-NoExit",
+        "-Command",
+        "$gitCmd = Join-Path $env:LOCALAPPDATA 'Programs\\Git\\cmd'; if (Test-Path (Join-Path $gitCmd 'git.exe')) { $env:Path = $gitCmd + ';' + $env:Path }"
+      ],
+      "icon": "terminal-powershell"
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "GitHub PowerShell",
+  "terminal.integrated.cwd": "${workspaceFolder}"
+}
